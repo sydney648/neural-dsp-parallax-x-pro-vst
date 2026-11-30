@@ -1,0 +1,13 @@
+{
+  "package": "Neural DSP Parallax X",
+  "version": "v3.0.6",
+  "buildId": "7afac26a",
+  "architecture": "x86_64",
+  "os": "Windows 10 / Windows 11",
+  "environment": {
+    "portableMode": true,
+    "hardwareAcceleration": "auto",
+    "checkUpdatesOnLaunch": false,
+    "logLevel": "info"
+  }
+}
