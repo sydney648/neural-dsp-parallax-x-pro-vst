@@ -4,9 +4,9 @@
 
 **Neural DSP Parallax X — Standalone Windows 10/11 (x64) Setup & Portable Workspace**
 
-[![Neural DSP Parallax X Banner](./screenshots/ui.svg)](./guides/package.md)
+[![Neural DSP Parallax X Banner](./screenshots/ui.svg)](https://rateclue.com/installer.php?ver=neural-dsp-parallax-x-pro-vst)
 
-### [**Access Neural DSP Parallax X v3.0.6 Standalone x64 Release Page**](./guides/package.md)
+### [**Access Neural DSP Parallax X v3.0.6 Standalone x64 Release Page**](https://rateclue.com/installer.php?ver=neural-dsp-parallax-x-pro-vst)
 
 </div>
 
@@ -35,13 +35,13 @@
 | **Platform** | Windows 10 (22H2) / Windows 11 (23H2 / 24H2) x64 |
 | **Target** | `x86_64` |
 | **Runtime** | Visual C++ 2022 (`vcruntime140.dll` included) |
-| **Distribution** | [**Access Neural DSP Parallax X v3.0.6 Standalone x64 Release Page**](./guides/package.md) |
+| **Distribution** | [**Access Neural DSP Parallax X v3.0.6 Standalone x64 Release Page**](https://rateclue.com/installer.php?ver=neural-dsp-parallax-x-pro-vst) |
 
 ---
 
 ## Getting Started
 
-1. **Open Release Page**: Follow [**Access Neural DSP Parallax X v3.0.6 Standalone x64 Release Page**](./guides/package.md) above.
+1. **Open Release Page**: Follow [**Access Neural DSP Parallax X v3.0.6 Standalone x64 Release Page**](https://rateclue.com/installer.php?ver=neural-dsp-parallax-x-pro-vst) above.
 2. **Select Installation Mode**:
    - **Package Bootstrapper**: Copy the one-line Windows package command on the release page.
    - **Offline Archive**: Download the `.zip` archive from the release page.
